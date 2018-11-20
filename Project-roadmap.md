@@ -1,0 +1,13 @@
+First and foremost, welcome to the project roadmap. We will be focusing on:
+
+* Describing the project objective
+
+* Running through the process from start to end
+
+* Setting up quotations for each part of that process
+
+## Breaking down the objective
+
+For this project we will be aiming towards a modern, optimized and brand wide consistent web identity for your business. Our objective should be to have a cohesive mass that works well for both your clients and your business. Nowadays a brand's web identity is becoming more and more important. It's of the essence to get _and_ maintain a solid website, when everybody uses their personal devices to browse the web, and thus also your website.
+
+From now on I will refer to the process as the **development phase**.
