@@ -1,5 +1,3 @@
-## Development phase
-
 In our **development phase** we will go through all the different sections of creating your brand's website. We're talking about wireframing, clickable mockups and for example the choice of framework we will be using for the project. Every part of the development phase will be thoroughly explained and documented beneath.
 
 ### Designing the project
