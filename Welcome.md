@@ -1,6 +1,6 @@
-# Project briefing
+# Project roadmap
 
-First and foremost, welcome to the project briefing. We will be focusing on:
+First and foremost, welcome to the project roadmap. We will be focusing on:
 
 * Describing the project objective
 
