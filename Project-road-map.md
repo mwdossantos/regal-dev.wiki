@@ -22,26 +22,38 @@ The first part of the **development phase**. Here we will be focusing on laying 
 
 ---
 
-#### 0. What pages do we need?
+### What pages do we need?
 
-#### 1. Wireframing for all pages
+When we look at our navigational architecture, we will be making sure the pages we want on the website are minimal, but contain everything the business needs. No unnecessary pages. 
 
-#### 2. Creating a brand wide styleguide
+Each page has its unique content which we'll go over:
 
-#### 3. Redesign of all pages using the consistency of the styleguide
+#### Landing page
 
-#### 4. Creating clickable mockups
+>Our landing page will contain the most crucial and relevant information. Each user that visits the page will need to feel drawn in by what they see at first.
+
+#### Team page
+
+>Our landing page will contain the most crucial and relevant information. Each user that visits the page will need to feel drawn in by what they see at first.
+
+### Wireframing for all pages
+
+### Creating a brand wide styleguide
+
+### Redesign of all pages using the consistency of the styleguide
+
+### Creating clickable mockups
 
 >As you may have noticed, we have now finished the "first" part of the **development phase**. Now that we have actually made the redesign we are ready to start building it.
 
-#### 5. Set up of the GitHub repository and main project hierarchy
+### Set up of the GitHub repository and main project hierarchy
 
-#### 6. Set up a (scalable) framework I will use to build the website
+### Set up a (scalable) framework I will use to build the website
 
-#### 7. Build all pages based on the mockups
+### Build all pages based on the mockups
 
-#### 8. Refractor and optimize the codebase
+### Refractor and optimize the codebase
 
-#### 9. Finalize the repo and make it ready to deploy
+### Finalize the repo and make it ready to deploy
 
-#### 10. Hosting and  maintaining the deployed website
+### Hosting and  maintaining the deployed website
