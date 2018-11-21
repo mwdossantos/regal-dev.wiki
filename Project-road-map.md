@@ -50,6 +50,8 @@ Next to having the most important partner on the landing page we will use this p
 
 > Of course, every page will be as detailed and well thought out as possible, with clear navigational structure and cutting edge design language principles.
 
+---
+
 ### Creating a brand wide styleguide
 
 This is a very important process that we need to do in order to make the business stand out from the crowd. Once designed, the style guide will offer us a rope to hold onto when we jump into designing the website. 
@@ -64,13 +66,27 @@ Every page will get a top down redesign which in essence means we will design it
 
 ### Creating clickable mockups
 
+In order to test the navigational structure of the website we will take our designed mockups and turn them into interactive clickable mockups. This means they will give us a great understanding of the actual page navigation and make sure we nail that part before spending multiple hours building a design that's not fun or easy to use.
 
+Clickable mockups can go in extreme detail, with high fidelity animations and `if and else` logic but we won't bother going there as we will have plenty of time to do that in the build process. 
 
 >As you may have noticed, we have now finished the "first" part of the **development phase**. Now that we have actually made the redesign we are ready to start building it.
 
 ### Set up of the GitHub repository and main project hierarchy
 
+You may already have heard about GitHub. In fact, you're reading this on GitHub! It's a beautiful place that gives millions of people access to a easy to use, flexible and safe source control system. 
+
+What's source control? In other words it's all about documenting every change you make to a file and thus giving you a clean history of your development process. 
+
+The reason we will be using this is because it gives us a backup solution as well as a way to easily test our website without any additional tools. The project hierarchy is quite simple. It will consist of our `root` where we host files such as design files, `README.md` and the `/src` folder. The most important folder is the `/src` folder as it will contain our actual website. 
+
+> For now this is enough about the project hierarchy. You can follow it by visiting the [Code]() section of this repository.
+
 ### Set up a (scalable) framework I will use to build the website
+
+Because we are talking about quite a "simple" website, we won't be using a specific framework such as React of Angular. These frameworks are great for bigger, scalable websites such as Instagram, but for this website it's overkill and would add an extensive amount to the development time. 
+
+That's not to say we won't be using any frameworks as for example, the Twitter and Instagram feed widgets are also frameworks, not as big, but still frameworks. In other words, the website will be built using custom `HTML`, `CSS` and `JS`(ES6) code.
 
 ### Build all pages based on the mockups
 
@@ -79,3 +95,5 @@ Every page will get a top down redesign which in essence means we will design it
 ### Finalize the repo and make it ready to deploy
 
 ### Hosting and  maintaining the deployed website
+
+### Quote
