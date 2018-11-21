@@ -70,7 +70,7 @@ Clickable mockups can go in extreme detail, with high fidelity animations and `i
 
 ## 2. Building the project
 
-The first part of the **development phase**. Here we will be focusing on laying the foundation for the website with navigational architecture, design and animations.
+The second part of the **development phase**. Time to get to work and make this beauty function properly!
 
 ### Set up of the GitHub repository and main project hierarchy
 
