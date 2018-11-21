@@ -30,17 +30,33 @@ Each page has its unique content which we'll go over:
 
 #### Landing page
 
->Our landing page will contain the most crucial and relevant information. Each user that visits the page will need to feel drawn in by what they see at first.
+Our landing page will contain the most crucial and relevant information. Each user that visits the page will need to feel drawn in by what they see at first.
 
 #### Team page
 
->Our landing page will contain the most crucial and relevant information. Each user that visits the page will need to feel drawn in by what they see at first.
+The teams that are representing Regal will be listed here, offering the visitor to learn more about each team and its players by clicking through them.
 
-### Wireframing for all pages
+#### Store page
+
+Everything that is being offered by Regal can be found here. From shirts to water bottles, they all link to a Metathread store page. This minimizes the amount of backend work needed here.
+
+#### Staff page
+
+The people behind the scenes are just as important for making the engine run and will get their dedicated page including more information about the Regal team.
+
+#### Staff page
+
+Next to having the most important partner on the landing page we will use this page to highlight all of the partners that are important to the business.
+
+> Of course, every page will be as detailed and well thought out as possible, with clear navigational structure and cutting edge design language principles.
 
 ### Creating a brand wide styleguide
 
+This is a very important process that we need to do in order to make the business stand out from the crowd. Once designed, the style guide will offer us a rope to hold onto when we jump into designing the website. Style guides most of the time include things like **typography**, **colour palettes** and **main design principles**.
+
 ### Redesign of all pages using the consistency of the styleguide
+
+
 
 ### Creating clickable mockups
 
