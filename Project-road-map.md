@@ -131,3 +131,5 @@ If you do need my help to transfer the site to a working domain, that is no prob
 The maintenance of the website should be fairly minimal but if there's anything wrong or a update is needed that should be no problem. Once done developing and refactoring the website should be maintainable by most web developers that have an understanding of `HTML`, `CSS` and `JS`(ES6).
 
 ### Quote
+
+Every key process in the development phase will be quoted and a total price run down can be found here. 
