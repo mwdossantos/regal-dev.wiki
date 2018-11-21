@@ -16,7 +16,7 @@ From now on I will refer to the process as the **development phase**.
 
 In our **development phase** we will go through all the different sections of creating your brand's website. We're talking about wireframing, clickable mockups and for example the choice of framework we will be using for the project. Every part of the development phase will be thoroughly explained and documented beneath.
 
-## Designing the project
+## 1. Designing the project
 
 The first part of the **development phase**. Here we will be focusing on laying the foundation for the website with navigational architecture, design and animations.
 
@@ -68,7 +68,7 @@ Clickable mockups can go in extreme detail, with high fidelity animations and `i
 
 >As you may have noticed, we have now finished the "first" part of the **development phase**. Now that we have actually made the redesign we are ready to start building it.
 
-## Building the project
+## 2. Building the project
 
 The first part of the **development phase**. Here we will be focusing on laying the foundation for the website with navigational architecture, design and animations.
 
@@ -114,6 +114,6 @@ If you do need my help to transfer the site to a working domain, that is no prob
 
 The maintenance of the website should be fairly minimal but if there's anything wrong or a update is needed that should be no problem. Once done developing and refactoring the website should be maintainable by most web developers that have an understanding of `HTML`, `CSS` and `JS`(ES6).
 
-### Quote
+## 3. Quote
 
 Every key process in the development phase will be quoted and a total price run down can be found here. 
