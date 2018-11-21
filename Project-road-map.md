@@ -20,8 +20,6 @@ In our **development phase** we will go through all the different sections of cr
 
 The first part of the **development phase**. Here we will be focusing on laying the foundation for the website with navigational architecture, design and animations.
 
----
-
 ### What pages do we need?
 
 When we look at our navigational architecture, we will be making sure the pages we want on the website are minimal, but contain everything the business needs. No unnecessary pages. 
@@ -73,8 +71,6 @@ Clickable mockups can go in extreme detail, with high fidelity animations and `i
 ## Building the project
 
 The first part of the **development phase**. Here we will be focusing on laying the foundation for the website with navigational architecture, design and animations.
-
----
 
 ### Set up of the GitHub repository and main project hierarchy
 
