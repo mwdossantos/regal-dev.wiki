@@ -6,13 +6,13 @@ First and foremost, welcome to the project roadmap. We will be focusing on:
 
 * Setting up quotations for each part of that process
 
-## Breaking down the objective
+# Breaking down the objective
 
 For this project we will be aiming towards a modern, optimized and brand wide consistent web identity for your business. Our objective should be to have a cohesive mass that works well for both your clients and your business. Nowadays a brand's web identity is becoming more and more important. It's of the essence to get _and_ maintain a solid website, when everybody uses their personal devices to browse the web, and thus also your website.
 
 From now on I will refer to the process as the **development phase**.
 
-## Development phase
+# Development phase
 
 In our **development phase** we will go through all the different sections of creating your brand's website. We're talking about wireframing, clickable mockups and for example the choice of framework we will be using for the project. Every part of the development phase will be thoroughly explained and documented beneath.
 
@@ -114,7 +114,7 @@ If you do need my help to transfer the site to a working domain, that is no prob
 
 The maintenance of the website should be fairly minimal but if there's anything wrong or a update is needed that should be no problem. Once done developing and refactoring the website should be maintainable by most web developers that have an understanding of `HTML`, `CSS` and `JS`(ES6).
 
-## 3. Quote
+# Quote
 
 Every key process in the development phase will be quoted and a total price run down can be found here. 
 
