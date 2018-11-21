@@ -52,13 +52,19 @@ Next to having the most important partner on the landing page we will use this p
 
 ### Creating a brand wide styleguide
 
-This is a very important process that we need to do in order to make the business stand out from the crowd. Once designed, the style guide will offer us a rope to hold onto when we jump into designing the website. Style guides most of the time include things like **typography**, **colour palettes** and **main design principles**.
+This is a very important process that we need to do in order to make the business stand out from the crowd. Once designed, the style guide will offer us a rope to hold onto when we jump into designing the website. 
 
-### Redesign of all pages using the consistency of the styleguide
+Style guides most of the time include things like **typography**, **colour palettes** and **main design principles**. They will benefit us in the long run as we don't have to rethink certain elements because we have defined them beforehand.
 
+### Redesign of all pages using the consistency of the style guide
 
+Now comes the extra fun part. The design of all the pages. This will cover every page and element that will be on the final website. Keep in mind the style guide we made earlier. It will allow us to reuse our elements/components and keep our development time as minimal as possible while still wielding perfect results. 
+
+Every page will get a top down redesign which in essence means we will design it in its highest fidelity possible. It will look 1:1 like the final built website. 
 
 ### Creating clickable mockups
+
+
 
 >As you may have noticed, we have now finished the "first" part of the **development phase**. Now that we have actually made the redesign we are ready to start building it.
 
