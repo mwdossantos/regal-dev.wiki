@@ -58,11 +58,15 @@ This is a very important process that we need to do in order to make the busines
 
 Style guides most of the time include things like **typography**, **colour palettes** and **main design principles**. They will benefit us in the long run as we don't have to rethink certain elements because we have defined them beforehand.
 
+---
+
 ### Redesign of all pages using the consistency of the style guide
 
 Now comes the extra fun part. The design of all the pages. This will cover every page and element that will be on the final website. Keep in mind the style guide we made earlier. It will allow us to reuse our elements/components and keep our development time as minimal as possible while still wielding perfect results. 
 
 Every page will get a top down redesign which in essence means we will design it in its highest fidelity possible. It will look 1:1 like the final built website. 
+
+---
 
 ### Creating clickable mockups
 
@@ -71,6 +75,8 @@ In order to test the navigational structure of the website we will take our desi
 Clickable mockups can go in extreme detail, with high fidelity animations and `if and else` logic but we won't bother going there as we will have plenty of time to do that in the build process. 
 
 >As you may have noticed, we have now finished the "first" part of the **development phase**. Now that we have actually made the redesign we are ready to start building it.
+
+---
 
 ### Set up of the GitHub repository and main project hierarchy
 
@@ -82,11 +88,15 @@ The reason we will be using this is because it gives us a backup solution as wel
 
 > For now this is enough about the project hierarchy. You can follow it by visiting the [Code](https://github.com/mwdossantos/regal-dev) section of this repository.
 
+---
+
 ### Set up a (scalable) framework I will use to build the website
 
 Because we are talking about quite a "simple" website, we won't be using a specific framework such as React of Angular. These frameworks are great for bigger, scalable websites such as Instagram, but for this website it's overkill and would add an extensive amount to the development time. 
 
 That's not to say we won't be using any frameworks. For example, the Twitter and Instagram feed widgets are also frameworks, not as big, but still frameworks. In other words, the website will be built using custom `HTML`, `CSS` and `JS`(ES6) code.
+
+---
 
 ### Build all pages based on the mockups
 
@@ -94,11 +104,15 @@ Now that we have defined our workflow and tools that we are going to use we will
 
 Just like with the style guide we will be creating reusable components/elements that will offer us a non destructive way of working. We don't want to rewrite a button every time we need one, right? 
 
+---
+
 ### Refactor and optimise the codebase
 
 After we have had a long development session, creating the whole website and navigation it's entirely possible that we made a few shortcuts here and there. 
 
 Refactoring the codebase is essential as it will make the website faster, get rid of for example double classes and functions, CSS we don't need and more. In layman's terms; getting rid of all the stuff we don't need.
+
+---
 
 ### Finalise the repo and make it ready to deploy
 
@@ -106,6 +120,10 @@ We're almost there! Now that we refactored the codebase it's a lot nicer and eas
 
 This section focusses on doing a [Lighthouse Audit](https://developers.google.com/web/tools/lighthouse/#devtools) and SEO test, to see how well it does on Google. This is important for every business, as you want to be found and loaded in light seconds.
 
+---
+
 ### Hosting and  maintaining the deployed website
+
+
 
 ### Quote
