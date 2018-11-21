@@ -110,7 +110,7 @@ Just like with the style guide we will be creating reusable components/elements 
 
 After we have had a long development session, creating the whole website and navigation it's entirely possible that we made a few shortcuts here and there. 
 
-Refactoring the codebase is essential as it will make the website faster, get rid of for example double classes and functions, CSS we don't need and more. In layman's terms; getting rid of all the stuff we don't need.
+Refactoring the codebase is essential as it will make the website faster, get rid of for example double classes and functions, `CSS` we don't need and more. In layman's terms; getting rid of all the stuff we don't need.
 
 ---
 
@@ -124,6 +124,10 @@ This section focusses on doing a [Lighthouse Audit](https://developers.google.co
 
 ### Hosting and  maintaining the deployed website
 
+The website can be easily downloaded from the GitHub once it's done and be hosted on your preferred domain name. That process however, lies outside of the actual development part. 
 
+If you do need my help to transfer the site to a working domain, that is no problem at all. 
+
+The maintenance of the website should be fairly minimal but if there's anything wrong or a update is needed that should be no problem. Once done developing and refactoring the website should be maintainable by most web developers that have an understanding of `HTML`, `CSS` and `JS`(ES6).
 
 ### Quote
