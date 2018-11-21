@@ -80,19 +80,31 @@ What's source control? In other words it's all about documenting every change yo
 
 The reason we will be using this is because it gives us a backup solution as well as a way to easily test our website without any additional tools. The project hierarchy is quite simple. It will consist of our `root` where we host files such as design files, `README.md` and the `/src` folder. The most important folder is the `/src` folder as it will contain our actual website. 
 
-> For now this is enough about the project hierarchy. You can follow it by visiting the [Code]() section of this repository.
+> For now this is enough about the project hierarchy. You can follow it by visiting the [Code](https://github.com/mwdossantos/regal-dev) section of this repository.
 
 ### Set up a (scalable) framework I will use to build the website
 
 Because we are talking about quite a "simple" website, we won't be using a specific framework such as React of Angular. These frameworks are great for bigger, scalable websites such as Instagram, but for this website it's overkill and would add an extensive amount to the development time. 
 
-That's not to say we won't be using any frameworks as for example, the Twitter and Instagram feed widgets are also frameworks, not as big, but still frameworks. In other words, the website will be built using custom `HTML`, `CSS` and `JS`(ES6) code.
+That's not to say we won't be using any frameworks. For example, the Twitter and Instagram feed widgets are also frameworks, not as big, but still frameworks. In other words, the website will be built using custom `HTML`, `CSS` and `JS`(ES6) code.
 
 ### Build all pages based on the mockups
 
-### Refractor and optimize the codebase
+Now that we have defined our workflow and tools that we are going to use we will start building the website based on the earlier designed mockups. 
 
-### Finalize the repo and make it ready to deploy
+Just like with the style guide we will be creating reusable components/elements that will offer us a non destructive way of working. We don't want to rewrite a button every time we need one, right? 
+
+### Refactor and optimise the codebase
+
+After we have had a long development session, creating the whole website and navigation it's entirely possible that we made a few shortcuts here and there. 
+
+Refactoring the codebase is essential as it will make the website faster, get rid of for example double classes and functions, CSS we don't need and more. In layman's terms; getting rid of all the stuff we don't need.
+
+### Finalise the repo and make it ready to deploy
+
+We're almost there! Now that we refactored the codebase it's a lot nicer and easier to read and edit by myself or other developers. 
+
+This section focusses on doing a [Lighthouse Audit](https://developers.google.com/web/tools/lighthouse/#devtools) and SEO test, to see how well it does on Google. This is important for every business, as you want to be found and loaded in light seconds.
 
 ### Hosting and  maintaining the deployed website
 
