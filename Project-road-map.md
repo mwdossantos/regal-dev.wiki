@@ -82,7 +82,7 @@ The reason we will be using this is because it gives us a backup solution as wel
 
 > For now this is enough about the project hierarchy. You can follow it by visiting the [Code](https://github.com/mwdossantos/regal-dev) section of this repository.
 
-### Building the actual website
+### Choosing our toolkit
 
 Because we are talking about quite a "simple" website, we won't be using a specific framework such as React of Angular. These frameworks are great for bigger, scalable websites such as Instagram, but for this website it's overkill and would add an extensive amount to the development time. 
 
@@ -117,3 +117,17 @@ The maintenance of the website should be fairly minimal but if there's anything 
 ## 3. Quote
 
 Every key process in the development phase will be quoted and a total price run down can be found here. 
+
+| Development phase                                              |      Price |
+|----------------------------------------------------------------|-----------:|
+| Creating a brand wide styleguide                               |   $ 100,00 |
+| Redesign of all pages using the consistency of the style guide |   $ 250,00 |
+| Creating clickable mockups                                     |   $ 100,00 |
+| Set up of the GitHub repository and main project hierarchy     |    $ 25,00 |
+| Choosing our toolkit                                           |    $ 50,00 |
+| Build all pages based on the mockups                           |   $ 300,00 |
+| Refactor and optimise the codebase                             |   $ 100,00 |
+| Finalise the repo and make it ready to deploy                  |    $ 25,00 |
+| Hosting and maintaining the deployed website                   |    $ 50,00 |
+|                                                                |            |
+| Total price                                                    | $ 1.000,00 |
