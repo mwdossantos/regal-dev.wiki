@@ -60,6 +60,10 @@ Now comes the extra fun part. The design of all the pages. This will cover every
 
 Every page will get a top down redesign which in essence means we will design it in its highest fidelity possible. It will look 1:1 like the final built website. 
 
+See the [home page](https://github.com/mwdossantos/regal-dev/blob/master/regal_home_mockup.png).
+
+See the [store page](https://github.com/mwdossantos/regal-dev/blob/master/regal_store_mockup.png).
+
 ### Creating clickable mockups
 
 In order to test the navigational structure of the website we will take our designed mockups and turn them into interactive clickable mockups. This means they will give us a great understanding of the actual page navigation and make sure we nail that part before spending multiple hours building a design that's not fun or easy to use.
